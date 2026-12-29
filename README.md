@@ -1,10 +1,10 @@
-# 石磨琉璃 Stone Glass
+# 石墨琉璃 Stone Glass
 
 Mira 主题插件（`contributes.themes`，数据型，无权限要求）。
 
 ![预览](preview/Preview.png)
 
-## v1.1 — 银灰玻璃
+## v1.1 — 石墨琉璃
 
 能做到的
 
