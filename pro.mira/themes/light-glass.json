@@ -1,0 +1,71 @@
+{
+  "label": "银灰·玻璃",
+  "family": "light",
+  "colors": {
+    "bg": "#ebebeb",
+    "chrome": "#e2e2e3",
+    "fg": "#3f3f3f",
+    "accent": "#555555"
+  },
+  "tokens": {
+    "--accent-text": "#4d4d4d",
+    "--accent-fg": "#ebebeb",
+    "--th-action": "#555555",
+    "--th-action-fg": "#ebebeb",
+    "--th-menu-on": "#dcdcdc",
+    "--th-bubble": "#f7f7f7",
+    "--th-bubble-own": "#dedee0",
+    "--th-window": "rgba(226, 226, 227, 0.20)",
+    "--edge-subtle": "rgba(136, 136, 136, 0.28)",
+    "--th-dropdown": "rgba(245, 245, 245, 0.82)",
+    "--th-modal-bg": "rgba(245, 245, 245, 0.78)",
+    "--th-row-on": "rgba(85, 85, 85, 0.22)",
+    "--th-selected-bg": "rgba(85, 85, 85, 0.18)",
+    "--th-row-hover": "rgba(85, 85, 85, 0.10)",
+    "--surface-0": "#ebebeb",
+    "--surface-1": "#e2e2e3",
+    "--surface-2": "#e0e0e0",
+    "--surface-3": "#d9d9d9",
+    "--surface-elev": "rgba(245, 245, 245, 0.82)",
+    "--pane-bg": "rgba(242, 242, 242, 0.68)",
+    "--th-surface": "var(--surface-0)",
+    "--th-sidebar": "var(--surface-1)",
+    "--th-panel": "var(--surface-2)",
+    "--th-panel-alt": "#e3e3e3",
+    "--th-inset": "#e8e8e8",
+    "--th-control-bg": "#e8e8e8",
+    "--th-control-bg-h": "#e2e2e2",
+    "--term-bg": "var(--surface-0)"
+  },
+  "style": {
+    "corners": "round"
+  },
+  "motion": {
+    "run": "beam",
+    "pointer": "light",
+    "select": "liquid",
+    "message": "rise"
+  },
+  "surfaceOpacity": 0.5,
+  "images": [
+    {
+      "area": "window",
+      "source": "assets/silver.webp",
+      "size": "cover",
+      "position": [
+        50,
+        50
+      ],
+      "opacity": 0.5,
+      "blur": 36,
+      "brightness": 1.0,
+      "mobile": {
+        "position": [
+          60,
+          50
+        ],
+        "size": "cover"
+      }
+    }
+  ]
+}

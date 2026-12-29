@@ -1,0 +1,20 @@
+{
+  "name": "aurora-glass",
+  "version": "1.1.0",
+  "description": "Aurora Glass theme pack — one dark and one light glass theme in a silver (#EBEBEB) + gray (#888888) palette: translucent panels over a softly frosted window texture. Includes a guide page explaining glass settings and which appearance settings Mira handles natively.",
+  "extensions": {
+    "pro.mira": {
+      "apiVersion": 1,
+      "displayName": "Aurora Glass",
+      "displayNameZh": "琉璃浮光",
+      "category": "themes",
+      "contributes": {
+        "themes": [
+          "pro.mira/themes/dark-glass.json",
+          "pro.mira/themes/light-glass.json"
+        ],
+        "settings": { "ui": "pro.mira/ui/guide.html" }
+      }
+    }
+  }
+}

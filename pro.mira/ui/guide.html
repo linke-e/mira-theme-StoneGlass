@@ -1,0 +1,86 @@
+<!DOCTYPE html>
+<html lang="zh-CN">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>琉璃浮光 · 主题指南</title>
+<style>
+  :root {
+    --ink: #ebebeb; --ink-2: rgba(235, 235, 235, 0.72); --ink-3: rgba(235, 235, 235, 0.5);
+    --card: rgba(255, 255, 255, 0.06); --card-edge: rgba(136, 136, 136, 0.3);
+    --page: #1b1b1e; --accent: #9a9aa0; --warn: #d9a35f; --ok: #7fc29a;
+  }
+  @media (prefers-color-scheme: light) {
+    :root {
+      --ink: #3f3f3f; --ink-2: rgba(63, 63, 63, 0.75); --ink-3: rgba(63, 63, 63, 0.5);
+      --card: rgba(255, 255, 255, 0.6); --card-edge: rgba(136, 136, 136, 0.4);
+      --page: #ebebeb; --accent: #555555; --warn: #9a6a2a; --ok: #3e7a58;
+    }
+  }
+  * { box-sizing: border-box; margin: 0; padding: 0; }
+  body {
+    font-family: "Segoe UI", "Microsoft YaHei", system-ui, sans-serif;
+    background: var(--page); color: var(--ink);
+    padding: 28px 22px 40px; max-width: 860px; margin: 0 auto;
+    line-height: 1.65; font-size: 14px;
+  }
+  h1 { font-size: 20px; font-weight: 650; letter-spacing: 0.5px; margin-bottom: 4px; }
+  .sub { color: var(--ink-3); font-size: 12.5px; margin-bottom: 22px; }
+  h2 { font-size: 15px; font-weight: 650; margin: 26px 0 10px; color: var(--accent); }
+  p { margin-bottom: 10px; color: var(--ink-2); }
+  strong { color: var(--ink); font-weight: 600; }
+  table { width: 100%; border-collapse: collapse; font-size: 13px; margin: 8px 0 4px; }
+  th, td { text-align: left; padding: 7px 10px; border-bottom: 1px solid var(--card-edge); vertical-align: top; }
+  th { color: var(--ink-3); font-weight: 600; font-size: 12px; }
+  .tag { display: inline-block; font-size: 11px; padding: 1px 8px; border-radius: 999px; border: 1px solid var(--card-edge); color: var(--ink-2); margin-right: 4px; white-space: nowrap; }
+  .tag.ok { color: var(--ok); border-color: var(--ok); }
+  .tag.no { color: var(--warn); border-color: var(--warn); }
+  .swatch { display: inline-block; width: 14px; height: 14px; border-radius: 4px; border: 1px solid var(--card-edge); vertical-align: -2px; margin-right: 6px; }
+  .foot { margin-top: 26px; color: var(--ink-3); font-size: 12px; border-top: 1px solid var(--card-edge); padding-top: 14px; }
+</style>
+</head>
+<body>
+  <h1>琉璃浮光 · 主题指南</h1>
+  <p class="sub">Aurora Glass v1.1 — 一暗一亮两套玻璃主题 · 主题网格（右上滑块按钮 / 设置 › 外观）里切换</p>
+
+  <h2>一、两个主题</h2>
+  <table>
+    <tr><th>主题</th><th>底色</th><th>文字</th><th>强调色</th></tr>
+    <tr>
+      <td><strong>银灰·玻璃</strong>（亮）</td>
+      <td><span class="swatch" style="background:#ebebeb"></span>银 #EBEBEB</td>
+      <td>深灰 #3F3F3F</td>
+      <td>灰 #555555（#888888 灰系）</td>
+    </tr>
+    <tr>
+      <td><strong>石墨·玻璃</strong>（暗）</td>
+      <td><span class="swatch" style="background:#1b1b1e"></span>石墨 #1B1B1E</td>
+      <td>银 #EBEBEB</td>
+      <td>灰 #9A9AA0（#888888 灰系）</td>
+    </tr>
+  </table>
+  <p>跟随系统明暗时自动落到对应主题。</p>
+
+  <h2>二、玻璃材质</h2>
+  <p><strong>玻璃透明</strong>：面板半透明（surfaceOpacity 0.58），窗口底也是半透明层，层次之间能透出底下的纹理。<strong>玻璃磨砂</strong>：窗口底层是一张主题自带的银灰/石墨纹理，以 14px 模糊铺底（Mira 的磨砂载体），面板浮在上面呈现亚克力观感。</p>
+  <p>想要更透、更磨砂或更实的档位：这些参数在主题文件里（<code>surfaceOpacity</code> / 图片 <code>opacity</code> / <code>blur</code>），调整后经开发挂载即时热重载生效。</p>
+
+  <h2>三、关于「上传图片作为背景图」</h2>
+  <p><span class="tag no">暂不支持</span>当前 Mira 版本没有「用户上传背景图片」的通道（主题图片只能随插件打包），也没有「颜色跟随图片自动定制」的取色机制。当 Mira 支持后，配色可按上传图片自动派生；当前默认配色为<strong>银 #EBEBEB + 灰 #888888 色系</strong>。</p>
+
+  <h2>四、动效</h2>
+  <p>主题带有的动效（输入框光束、指针光、液态选区、消息升起）可被<strong>设置 › 外观与语言 › 主题动效</strong>总开关一键关闭；系统「减少动态效果」时不播放。面板、弹出层与列表的基础过渡动画由 Mira 自带的动态效果设置承担。</p>
+
+  <h2>五、哪些外观项在哪里调</h2>
+  <table>
+    <tr><th>外观项</th><th>调法</th></tr>
+    <tr><td><span class="tag ok">可调</span> 玻璃透明 / 磨砂</td><td>主题文件参数（surfaceOpacity / blur），调整后热重载生效</td></tr>
+    <tr><td><span class="tag ok">可调</span> 字号</td><td>Mira 自带「字号档位」：设置 › 外观与语言（标准 / 大 / 特大）</td></tr>
+    <tr><td><span class="tag ok">可调</span> 动态效果总开关</td><td>设置 › 外观与语言 › 主题动效</td></tr>
+    <tr><td><span class="tag no">暂无</span> 上传图片作背景 / 取色跟随图片</td><td>当前 Mira 版本未提供该通道</td></tr>
+    <tr><td><span class="tag no">暂无</span> 字体名 / 字重 / 窗口缩放 / 平滑滚动</td><td>当前 Mira 版本未提供；主题文件禁止携带字体/CSS</td></tr>
+  </table>
+
+  <div class="foot">琉璃浮光 Aurora Glass v1.1.0 · 纹理为程序生成（银灰 / 石墨），随主题打包，共 ~24 KB。</div>
+</body>
+</html>
